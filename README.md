@@ -4,9 +4,9 @@ A full-stack application built for Zeerostock buyers and suppliers. This monorep
 
 ## 🚀 Live Demo & Links
 
-- **Frontend URL:**
-- **Backend URL:**
-- **Screen Recording:**
+- **Frontend URL: https://inventory-search-zeerostock.vercel.app/**
+- **Backend URL: https://zeerostock-api.onrender.com/api/**
+- **Screen Recording: https://www.loom.com/share/e3542a5af94843e5b8d3859ab727db17**
 
 ---
 
@@ -98,7 +98,16 @@ To ensure the system scales with millions of inventory records:
 
 ## 📸 Screenshots
 
-_(Insert screenshots of the UI here)_
+<img width="1919" height="974" alt="image" src="https://github.com/user-attachments/assets/4c84961e-cbff-42f2-97e4-c87d98593b42" />
+
+----
+<img width="1410" height="974" alt="image" src="https://github.com/user-attachments/assets/867de7fe-c751-4138-8eed-fa67bdbf6c41" />
+
+-----
+<img width="1411" height="982" alt="image" src="https://github.com/user-attachments/assets/3c0e7ab0-d205-4b51-8f1e-df089fd37cfa" />
+
+----
+<img width="1694" height="419" alt="image" src="https://github.com/user-attachments/assets/0d2bed69-c1b5-48b4-84ef-2df6a87f0f89" />
 
 ```
 
