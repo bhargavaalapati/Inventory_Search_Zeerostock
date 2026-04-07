@@ -4,12 +4,10 @@
     "lib": ["ES2022"],
     "module": "ESNext",
     "skipLibCheck": true,
-
-    /* Strictness & Casing Fixes */
+    
     "strict": true,
     "forceConsistentCasingInFileNames": true,
-
-    /* Bundler mode */
+    
     "moduleResolution": "bundler",
     "allowImportingTsExtensions": true,
     "isolatedModules": true,
